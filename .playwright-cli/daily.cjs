@@ -1,0 +1,63 @@
+async page=>{
+ page.setDefaultTimeout(3000)
+ const errors=[]
+ page.on('pageerror',e=>errors.push(e.message))
+ const check=(ok,msg)=>{if(!ok)throw Error(msg+errors.join())}
+ const loc=s=>page.locator(s)
+ const click=a=>loc('[data-a="'+a+'"]').first().click()
+ const row=s=>loc('.row').filter({hasText:s})
+ const original=await page.evaluate(()=>localStorage.getItem('ravaal-v1'))
+ const save=()=>loc('dialog button.primary').click()
+ try{
+ await page.reload()
+ await page.setViewportSize({width:360,height:800})
+ await click('shift:7')
+ await click('shift:-7')
+ for(const [title,daily] of [['کار روزانه',true],['کار تکی',false]]){
+  await click('new')
+  check(await loc('[value=once]').isChecked(),'default')
+  await loc('[name=title]').fill(title)
+  if(daily)await loc('[value=daily]').check()
+  check(await loc('dialog').evaluate(el=>el.scrollWidth<=el.clientWidth),'overflow')
+  await save()
+  check(await row(title).count()===1,'create '+title)
+ }
+ const daily=row('کار روزانه')
+ await daily.locator('.check').click()
+ await page.reload()
+ check(await daily.locator('[aria-label="بازگرداندن کار"]').count()===1,'saved')
+ await click('shift:7')
+ check(await daily.count()===1 && await row('کار تکی').count()===0,'recurrence')
+ check(await daily.locator('[aria-label="انجام شد"]').count()===1,'independent')
+ await daily.locator('.task').click()
+ check(await loc('[value=daily]').isChecked(),'edit daily')
+ await loc('[value=once]').check()
+ await save()
+ check(await daily.count()===1,'last day')
+ await click('shift:7')
+ check(await daily.count()===0,'stopped')
+ await click('go:today')
+ check(await daily.locator('[aria-label="بازگرداندن کار"]').count()===1,'history')
+ await click('go:inbox')
+ await loc('#quick input').first().fill('کار سریع')
+ await loc('#quick input[type=checkbox]').check()
+ await loc('#quick button').click()
+ await click('new')
+ await loc('[name=title]').fill('کار صندوق')
+ await loc('[value=daily]').check()
+ await save()
+ await click('go:today')
+ check(await row('کار سریع').count()===1 && await row('کار صندوق').count()===1,'inbox')
+ await row('کار سریع').locator('.task').click()
+ await page.evaluate(()=>window.confirm=()=>true)
+ await click('delete')
+ await click('shift:7')
+ check(await row('کار سریع').count()===0 && await row('کار صندوق').count()===1,'delete')
+ check(!errors.length,'runtime')
+ return 'passed'
+ }finally{
+ await page.evaluate(s=>localStorage.setItem('ravaal-v1',s),original)
+ await page.reload()
+ }
+}
+

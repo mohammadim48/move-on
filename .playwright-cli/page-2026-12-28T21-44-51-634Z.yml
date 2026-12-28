@@ -1,0 +1,207 @@
+- generic [ref=e1]:
+  - complementary [ref=e2]:
+    - generic [ref=e405]: روال
+    - navigation [ref=e409]:
+      - button "امروز" [ref=e410] [cursor=pointer]
+      - button "صندوق ورودی" [ref=e414] [cursor=pointer]
+      - paragraph [ref=e419]: مسیرهای من
+      - button "مطالعه فنی" [ref=e420] [cursor=pointer]
+      - button "سلامت جسم و روان" [ref=e424] [cursor=pointer]
+      - button "نویسندگی" [ref=e429] [cursor=pointer]
+    - generic [ref=e435]:
+      - generic [ref=e436]: م
+      - generic [ref=e437]: محمد
+      - button "تنظیمات" [ref=e438] [cursor=pointer]
+  - main [ref=e40]:
+    - generic [ref=e41]:
+      - generic [ref=e42]:
+        - heading "امروز" [level=1] [ref=e43]
+        - button "اعلان‌ها" [ref=e44] [cursor=pointer]
+        - button "گزارش هفتگی" [ref=e47] [cursor=pointer]
+        - button "افزودن کار" [ref=e50] [cursor=pointer]
+      - generic [ref=e52]:
+        - heading "سلام، محمد!" [level=2] [ref=e53]
+        - paragraph [ref=e54]: سه‌شنبه، ۸ دی ۱۴۰۵
+        - generic [ref=e443]:
+          - generic [ref=e444]: ۰ از ۲ کار انجام شده
+          - generic [ref=e445]: ۰٪
+      - generic [ref=e60]:
+        - button "هفته قبل" [ref=e61] [cursor=pointer]
+        - button "شنبه، ۵ دی ۱۴۰۵" [ref=e64] [cursor=pointer]:
+          - generic [ref=e65]: شنبه
+          - generic [ref=e66]: ۵
+        - button "یکشنبه، ۶ دی ۱۴۰۵" [ref=e67] [cursor=pointer]:
+          - generic [ref=e68]: یکشنبه
+          - generic [ref=e69]: ۶
+        - button "دوشنبه، ۷ دی ۱۴۰۵" [ref=e70] [cursor=pointer]:
+          - generic [ref=e71]: دوشنبه
+          - generic [ref=e72]: ۷
+        - button "سه‌شنبه، ۸ دی ۱۴۰۵" [ref=e73] [cursor=pointer]:
+          - generic [ref=e74]: سه‌شنبه
+          - generic [ref=e75]: ۸
+        - button "چهارشنبه، ۹ دی ۱۴۰۵" [ref=e76] [cursor=pointer]:
+          - generic [ref=e77]: چهارشنبه
+          - generic [ref=e78]: ۹
+        - button "پنجشنبه، ۱۰ دی ۱۴۰۵" [ref=e79] [cursor=pointer]:
+          - generic [ref=e80]: پنجشنبه
+          - generic [ref=e81]: ۱۰
+        - button "جمعه، ۱۱ دی ۱۴۰۵" [ref=e82] [cursor=pointer]:
+          - generic [ref=e83]: جمعه
+          - generic [ref=e84]: ۱۱
+        - button "هفته بعد" [ref=e85] [cursor=pointer]
+      - region "تنظیم انرژی امروز" [ref=e88]:
+        - generic [ref=e89]:
+          - generic [ref=e90]: انرژی امروز
+          - strong [ref=e91]:
+            - generic [ref=e92]: ۱۵
+            - generic [ref=e93]: ٪
+        - generic [ref=e94]:
+          - slider "انرژی امروز" [ref=e97]: "15"
+          - generic [ref=e98]:
+            - button "۱۵٪ کم" [active] [ref=e99] [cursor=pointer]
+            - button "۵۰٪ معمولی" [ref=e100] [cursor=pointer]
+            - button "۱۰۰٪ کامل" [ref=e101] [cursor=pointer]
+      - generic [ref=e102]:
+        - generic [ref=e447]:
+          - generic [ref=e448]:
+            - heading "برنامه امروز" [level=2] [ref=e449]
+            - generic [ref=e450]: ۲
+          - generic [ref=e451]: ۵ کار برای بعد
+        - generic [ref=e452]:
+          - generic [ref=e453]:
+            - generic [ref=e454]:
+              - heading "امروز" [level=2] [ref=e455]
+              - button "همه کارها" [ref=e456] [cursor=pointer]
+            - generic [ref=e458]:
+              - button "انجام شد" [ref=e459] [cursor=pointer]
+              - button "مقدار، ارجاع و کپی در جاوااسکریپت پیشنهاد بعدی" [ref=e462] [cursor=pointer]:
+                - generic [ref=e463]:
+                  - text: مقدار، ارجاع و کپی در جاوااسکریپت
+                  - generic [ref=e464]: پیشنهاد بعدی
+              - generic [ref=e465]: درس
+              - generic [ref=e468]: ۴۵ دقیقه
+              - button "جزئیات و ویرایش" [ref=e472] [cursor=pointer]
+            - generic [ref=e477]:
+              - button "انجام شد" [ref=e478] [cursor=pointer]
+              - button "تمرین عملی · کپی سبد خرید" [ref=e481] [cursor=pointer]
+              - generic [ref=e483]: درس
+              - generic [ref=e486]: ۴۵ دقیقه
+              - button "جزئیات و ویرایش" [ref=e490] [cursor=pointer]
+            - button "افزودن کار" [ref=e495] [cursor=pointer]
+          - region "پیشنهاد روزهای بعد" [ref=e497]:
+            - generic [ref=e499]:
+              - generic [ref=e500]:
+                - generic [ref=e501]:
+                  - text: فردا
+                  - generic [ref=e502]: ۹
+                - button "برگرداندن به امروز، کدنویسی بدون AI · تغییر تعداد محصول" [ref=e503] [cursor=pointer]:
+                  - generic [ref=e504]: کدنویسی بدون AI · تغییر تعداد محصول
+                  - generic [ref=e505]: ۴۵ دقیقه
+                - button "برگرداندن به امروز، نوشتن پیش‌نویس «فانوس‌بان»" [ref=e508] [cursor=pointer]:
+                  - generic [ref=e509]: نوشتن پیش‌نویس «فانوس‌بان»
+                  - generic [ref=e510]: ۳۰ دقیقه
+                - button "افزودن به امروز، طرح صحنهٔ بعدی «فانوس‌بان»" [ref=e514] [cursor=pointer]:
+                  - generic [ref=e515]: طرح صحنهٔ بعدی «فانوس‌بان»
+                  - generic [ref=e516]: ۱۵ دقیقه
+                - button "افزودن به امروز، ساخت نمونهٔ کوچک از یک باگ" [ref=e520] [cursor=pointer]:
+                  - generic [ref=e521]: ساخت نمونهٔ کوچک از یک باگ
+                  - generic [ref=e522]: ۲۵ دقیقه
+                - button "افزودن به امروز، پاسخ شفاهی به سؤال مصاحبه" [ref=e525] [cursor=pointer]:
+                  - generic [ref=e526]: پاسخ شفاهی به سؤال مصاحبه
+                  - generic [ref=e527]: ۱۰ دقیقه
+                - button "افزودن به امروز، وقفه بین دو نوبت کدنویسی" [ref=e530] [cursor=pointer]:
+                  - generic [ref=e531]: وقفه بین دو نوبت کدنویسی
+                  - generic [ref=e532]: ۵ دقیقه
+              - generic [ref=e536]:
+                - generic [ref=e537]:
+                  - text: پنجشنبه
+                  - generic [ref=e538]: ۱۰
+                - button "برگرداندن به امروز، مرور و ارزیابی روزانه" [ref=e539] [cursor=pointer]:
+                  - generic [ref=e540]: مرور و ارزیابی روزانه
+                  - generic [ref=e541]: ۴۵ دقیقه
+                - button "افزودن به امروز، نوشتن تست برای یک حالت مرزی" [ref=e544] [cursor=pointer]:
+                  - generic [ref=e545]: نوشتن تست برای یک حالت مرزی
+                  - generic [ref=e546]: ۲۰ دقیقه
+                - button "افزودن به امروز، امتحان یک ایده از کتاب" [ref=e549] [cursor=pointer]:
+                  - generic [ref=e550]: امتحان یک ایده از کتاب
+                  - generic [ref=e551]: ۳۰ دقیقه
+                - button "افزودن به امروز، پیاده‌روی بدون گوشی" [ref=e555] [cursor=pointer]:
+                  - generic [ref=e556]: پیاده‌روی بدون گوشی
+                  - generic [ref=e557]: ۲۰ دقیقه
+                - button "افزودن به امروز، احوال‌پرسی با یک دوست" [ref=e561] [cursor=pointer]:
+                  - generic [ref=e562]: احوال‌پرسی با یک دوست
+                  - generic [ref=e563]: ۱۰ دقیقه
+              - generic [ref=e567]:
+                - generic [ref=e568]:
+                  - text: جمعه
+                  - generic [ref=e569]: ۱۱
+                - button "برگرداندن به امروز، تمرین قدرتی در خانه" [ref=e570] [cursor=pointer]:
+                  - generic [ref=e571]: تمرین قدرتی در خانه
+                  - generic [ref=e572]: ۲۰ دقیقه
+                - button "افزودن به امروز، مرور زمان بازی و اینستاگرام" [ref=e576] [cursor=pointer]:
+                  - generic [ref=e577]: مرور زمان بازی و اینستاگرام
+                  - generic [ref=e578]: ۱۰ دقیقه
+                - button "افزودن به امروز، خالی‌کردن ذهن روی کاغذ" [ref=e582] [cursor=pointer]:
+                  - generic [ref=e583]: خالی‌کردن ذهن روی کاغذ
+                  - generic [ref=e584]: ۷ دقیقه
+                - button "افزودن به امروز، بازنویسی یک بند از «فانوس‌بان»" [ref=e588] [cursor=pointer]:
+                  - generic [ref=e589]: بازنویسی یک بند از «فانوس‌بان»
+                  - generic [ref=e590]: ۲۰ دقیقه
+                - button "افزودن به امروز، گفت‌وگو با شخصیت اصلی" [ref=e594] [cursor=pointer]:
+                  - generic [ref=e595]: گفت‌وگو با شخصیت اصلی
+                  - generic [ref=e596]: ۱۲ دقیقه
+              - generic [ref=e600]:
+                - generic [ref=e601]:
+                  - text: شنبه
+                  - generic [ref=e602]: ۱۲
+                - button "برگرداندن به امروز، مطالعه کتاب توسعه فردی" [ref=e603] [cursor=pointer]:
+                  - generic [ref=e604]: مطالعه کتاب توسعه فردی
+                  - generic [ref=e605]: ۱۵ دقیقه
+                - button "افزودن به امروز، مرتب‌کردن فضای کار" [ref=e609] [cursor=pointer]:
+                  - generic [ref=e610]: مرتب‌کردن فضای کار
+                  - generic [ref=e611]: ۸ دقیقه
+                - button "افزودن به امروز، آماده‌کردن اتاق برای خواب" [ref=e615] [cursor=pointer]:
+                  - generic [ref=e616]: آماده‌کردن اتاق برای خواب
+                  - generic [ref=e617]: ۱۰ دقیقه
+                - button "افزودن به امروز، بررسی پیوستگی داستان" [ref=e621] [cursor=pointer]:
+                  - generic [ref=e622]: بررسی پیوستگی داستان
+                  - generic [ref=e623]: ۲۰ دقیقه
+                - button "افزودن به امروز، آزمون صدای دو شخصیت" [ref=e627] [cursor=pointer]:
+                  - generic [ref=e628]: آزمون صدای دو شخصیت
+                  - generic [ref=e629]: ۱۵ دقیقه
+      - generic [ref=e633]:
+        - generic [ref=e634]:
+          - heading "پیشنهادهای بیشتر" [level=2] [ref=e635]
+          - generic [ref=e636]: ۳۲
+        - paragraph [ref=e637]: هر کدام را که انتخاب کنی، به برنامهٔ همین روز اضافه می‌شود.
+        - group "نوع پیشنهاد" [ref=e638]:
+          - button "منتخب روز" [pressed] [ref=e639] [cursor=pointer]
+          - button "نویسندگی" [ref=e640] [cursor=pointer]
+          - button "جسم" [ref=e641] [cursor=pointer]
+          - button "ذهن" [ref=e642] [cursor=pointer]
+          - button "برنامه‌نویسی" [ref=e643] [cursor=pointer]
+          - button "همه" [ref=e644] [cursor=pointer]
+        - article [ref=e645]:
+          - generic [ref=e646]:
+            - generic [ref=e647]: نویسندگی · ۱۵ دقیقه
+            - heading "طرح صحنهٔ بعدی «فانوس‌بان»" [level=3] [ref=e651]
+            - paragraph [ref=e652]: سه جمله بنویس. شخصیت چه می‌خواهد؟ چه چیزی سد راه اوست؟ در پایان صحنه چه تغییری می‌کند؟
+          - button "افزودن طرح صحنهٔ بعدی «فانوس‌بان»" [ref=e653] [cursor=pointer]: افزودن
+        - article [ref=e655]:
+          - generic [ref=e656]:
+            - generic [ref=e657]: برنامه‌نویسی · ۲۰ دقیقه
+            - heading "نوشتن تست برای یک حالت مرزی" [level=3] [ref=e660]
+            - paragraph [ref=e661]: یک تابع از تمرین اخیرت انتخاب کن. برای ورودی خالی، حالت عادی و یک ورودی غیرمنتظره تست بنویس و اجرا کن.
+          - button "افزودن نوشتن تست برای یک حالت مرزی" [ref=e662] [cursor=pointer]: افزودن
+        - article [ref=e664]:
+          - generic [ref=e665]:
+            - generic [ref=e666]: ذهن · ۱۰ دقیقه
+            - heading "مرور زمان بازی و اینستاگرام" [level=3] [ref=e670]
+            - paragraph [ref=e671]: زمان مصرف امروز را ببین و در سلامت ثبت کن. یک موقعیت را مشخص کن که دفعهٔ بعد می‌توانی به‌جایش کار دلخواه دیگری انجام دهی.
+          - button "افزودن مرور زمان بازی و اینستاگرام" [ref=e672] [cursor=pointer]: افزودن
+        - article [ref=e674]:
+          - generic [ref=e675]:
+            - generic [ref=e676]: جسم · ۸ دقیقه
+            - heading "مرتب‌کردن فضای کار" [level=3] [ref=e680]
+            - paragraph [ref=e681]: روی میز را خلوت کن. جای نمایشگر، صندلی و صفحه‌کلید را طوری تنظیم کن که راحت باشی.
+          - button "افزودن مرتب‌کردن فضای کار" [ref=e682] [cursor=pointer]: افزودن

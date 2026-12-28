@@ -1,0 +1,101 @@
+- generic [active] [ref=e1]:
+  - complementary [ref=e2]:
+    - generic [ref=e3]: روال
+    - navigation [ref=e7]:
+      - button "امروز" [ref=e8] [cursor=pointer]
+      - button "صندوق ورودی" [ref=e12] [cursor=pointer]
+      - paragraph [ref=e17]: مسیرهای من
+      - button "مطالعه فنی" [ref=e18] [cursor=pointer]
+      - button "سلامت جسم و روان" [ref=e22] [cursor=pointer]
+      - button "نویسندگی" [ref=e27] [cursor=pointer]
+    - generic [ref=e33]:
+      - generic [ref=e34]: م
+      - generic [ref=e35]: محمد
+      - button "تنظیمات" [ref=e36] [cursor=pointer]
+  - main [ref=e40]:
+    - generic [ref=e41]:
+      - generic [ref=e42]:
+        - heading "امروز" [level=1] [ref=e43]
+        - button "اعلان‌ها" [ref=e44] [cursor=pointer]
+        - button "گزارش هفتگی" [ref=e47] [cursor=pointer]
+        - button "افزودن کار" [ref=e50] [cursor=pointer]
+      - generic [ref=e52]:
+        - heading "سلام، محمد!" [level=2] [ref=e53]
+        - paragraph [ref=e54]: سه‌شنبه، ۸ دی ۱۴۰۵
+        - generic [ref=e56]:
+          - generic [ref=e57]: ۰ از ۷ کار انجام شده
+          - generic [ref=e58]: ۰٪
+      - generic [ref=e60]:
+        - button "هفته قبل" [ref=e61] [cursor=pointer]
+        - button "شنبه، ۵ دی ۱۴۰۵" [ref=e64] [cursor=pointer]:
+          - generic [ref=e65]: شنبه
+          - generic [ref=e66]: ۵
+        - button "یکشنبه، ۶ دی ۱۴۰۵" [ref=e67] [cursor=pointer]:
+          - generic [ref=e68]: یکشنبه
+          - generic [ref=e69]: ۶
+        - button "دوشنبه، ۷ دی ۱۴۰۵" [ref=e70] [cursor=pointer]:
+          - generic [ref=e71]: دوشنبه
+          - generic [ref=e72]: ۷
+        - button "سه‌شنبه، ۸ دی ۱۴۰۵" [ref=e73] [cursor=pointer]:
+          - generic [ref=e74]: سه‌شنبه
+          - generic [ref=e75]: ۸
+        - button "چهارشنبه، ۹ دی ۱۴۰۵" [ref=e76] [cursor=pointer]:
+          - generic [ref=e77]: چهارشنبه
+          - generic [ref=e78]: ۹
+        - button "پنجشنبه، ۱۰ دی ۱۴۰۵" [ref=e79] [cursor=pointer]:
+          - generic [ref=e80]: پنجشنبه
+          - generic [ref=e81]: ۱۰
+        - button "جمعه، ۱۱ دی ۱۴۰۵" [ref=e82] [cursor=pointer]:
+          - generic [ref=e83]: جمعه
+          - generic [ref=e84]: ۱۱
+        - button "هفته بعد" [ref=e85] [cursor=pointer]
+      - generic [ref=e88]:
+        - heading "برنامه امروز" [level=2] [ref=e89]
+        - generic [ref=e90]: ۷
+        - button "همه کارها" [ref=e91] [cursor=pointer]
+      - generic [ref=e93]:
+        - button "انجام شد" [ref=e94] [cursor=pointer]
+        - button "مقدار، ارجاع و کپی در جاوااسکریپت پیشنهاد بعدی" [ref=e97] [cursor=pointer]:
+          - generic [ref=e98]:
+            - text: مقدار، ارجاع و کپی در جاوااسکریپت
+            - generic [ref=e99]: پیشنهاد بعدی
+        - generic [ref=e100]: درس
+        - generic [ref=e103]: ۴۵ دقیقه
+        - button "جزئیات و ویرایش" [ref=e107] [cursor=pointer]
+      - generic [ref=e112]:
+        - button "انجام شد" [ref=e113] [cursor=pointer]
+        - button "مطالعه کتاب توسعه فردی" [ref=e116] [cursor=pointer]
+        - generic [ref=e118]: سلامت
+        - generic [ref=e122]: ۱۵ دقیقه
+        - button "جزئیات و ویرایش" [ref=e126] [cursor=pointer]
+      - generic [ref=e131]:
+        - button "انجام شد" [ref=e132] [cursor=pointer]
+        - button "تمرین عملی · کپی سبد خرید" [ref=e135] [cursor=pointer]
+        - generic [ref=e137]: درس
+        - generic [ref=e140]: ۴۵ دقیقه
+        - button "جزئیات و ویرایش" [ref=e144] [cursor=pointer]
+      - generic [ref=e149]:
+        - button "انجام شد" [ref=e150] [cursor=pointer]
+        - button "کدنویسی بدون AI · تغییر تعداد محصول" [ref=e153] [cursor=pointer]
+        - generic [ref=e155]: درس
+        - generic [ref=e158]: ۴۵ دقیقه
+        - button "جزئیات و ویرایش" [ref=e162] [cursor=pointer]
+      - generic [ref=e167]:
+        - button "انجام شد" [ref=e168] [cursor=pointer]
+        - button "مرور و ارزیابی روزانه" [ref=e171] [cursor=pointer]
+        - generic [ref=e173]: درس
+        - generic [ref=e176]: ۴۵ دقیقه
+        - button "جزئیات و ویرایش" [ref=e180] [cursor=pointer]
+      - generic [ref=e185]:
+        - button "انجام شد" [ref=e186] [cursor=pointer]
+        - button "تمرین قدرتی در خانه" [ref=e189] [cursor=pointer]
+        - generic [ref=e191]: سلامت
+        - generic [ref=e195]: ۲۰ دقیقه
+        - button "جزئیات و ویرایش" [ref=e199] [cursor=pointer]
+      - generic [ref=e204]:
+        - button "انجام شد" [ref=e205] [cursor=pointer]
+        - button "نوشتن پیش‌نویس «فانوس‌بان»" [ref=e208] [cursor=pointer]
+        - generic [ref=e210]: نویسندگی
+        - generic [ref=e214]: ۳۰ دقیقه
+        - button "جزئیات و ویرایش" [ref=e218] [cursor=pointer]
+      - button "افزودن کار" [ref=e223] [cursor=pointer]

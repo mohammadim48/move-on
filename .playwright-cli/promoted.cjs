@@ -1,0 +1,47 @@
+async page=>{
+ page.setDefaultTimeout(4000)
+ const errors=[]
+ page.on('pageerror',e=>errors.push(e.message))
+ const check=(b,m)=>{if(!b)throw Error(m+errors.join())}
+ const l=s=>page.locator(s)
+ const click=a=>l('[data-a="'+a+'"]').first().click()
+ const count=n=>page.waitForFunction(n=>document.querySelectorAll('.active-day .row').length===n,n)
+ const ids=()=>l('.row').evaluateAll(es=>es.map(el=>el.dataset.task).sort())
+ const orig=await page.evaluate(()=>localStorage.getItem('ravaal-v1'))
+ try{
+ await page.reload()
+ await click('power:50')
+ await count(7)
+ const initial=await ids()
+ await click('power:100')
+ await count(15)
+ const high=await ids()
+ await click('power:50')
+ await count(7)
+ check((await ids()).join()===initial.join(),'base mismatch')
+ await page.reload()
+ check(await l('.deferred').count()===8,'8 scheduled moves')
+ const sample=l('.future-day').filter({has:l('.deferred')}).first()
+ const card=await sample.locator('.deferred').first().getAttribute('data-move')
+ const dest=await sample.locator('.forecast-heading').getAttribute('data-a')
+ await click(dest)
+ check((await ids()).includes(card),'missing at destination')
+ await click('go:today')
+ await click('power:100')
+ await count(15)
+ check((await ids()).join()===high.join(),'identity changed')
+ await click(dest)
+ check(!(await ids()).includes(card),'still in destination')
+ await click('go:today')
+ await click('power:15')
+ await count(2)
+ await click('power:100')
+ await count(15)
+ check((await ids()).join()===high.join(),'return after low')
+ check(!errors.length,'runtime')
+ return 'passed'
+ }finally{
+ await page.evaluate(value=>localStorage.setItem('ravaal-v1',value),orig)
+ await page.reload()
+ }
+}
